@@ -1,6 +1,5 @@
 # **「🤖 터미널 기반 Claude Code AI 에이전트 활용 가이드」**
 
-![Claude Code](https://img.shields.io/badge/Claude_Code-치트시트-D97757?style=for-the-badge)
 Claude Code 공식 문서를 기준으로 **일상적으로 가장 많이 쓰는** 슬래시 명령어, CLI 명령/플래그, 단축키를 한국어로 정리했습니다.
 
 > 📅 기준일: 2026-12-11 (Claude Code v2.1.3xx 대 문서)
