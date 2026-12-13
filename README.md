@@ -1,11 +1,12 @@
-# Claude Code 자주 쓰는 명령어 치트시트
+# **「🤖 터미널 기반 Claude Code AI 에이전트 활용 가이드」**
 
+![Claude Code](https://img.shields.io/badge/Claude_Code-치트시트-D97757?style=for-the-badge)
 Claude Code 공식 문서를 기준으로 **일상적으로 가장 많이 쓰는** 슬래시 명령어, CLI 명령/플래그, 단축키를 한국어로 정리했습니다.
 
 > 📅 기준일: 2026-12-11 (Claude Code v2.1.3xx 대 문서)
 > 📚 출처: [Commands](https://code.claude.com/docs/en/commands) · [CLI reference](https://code.claude.com/docs/en/cli-reference) · [Interactive mode](https://code.claude.com/docs/en/interactive-mode)
 >
-> ⚠️ 공식 문서에는 "사용 빈도" 통계가 없습니다. 어떤 명령어를 "자주 쓰는 것"으로 고를지는 작성자가 판단했습니다. 설명은 공식 문서를 번역·요약한 것입니다. Claude Code는 업데이트가 잦으니 최신 목록은 세션에서 `/`를 입력하거나 `/help`로 확인하세요.
+> ⚠️ 공식 문서에는 "사용 빈도" 통계가 없습니다. 설명은 공식 문서를 번역·요약한 것입니다. Claude Code는 업데이트가 잦으니 최신 목록은 세션에서 `/`를 입력하거나 `/help`로 확인하세요.
 
 ## 목차
 
